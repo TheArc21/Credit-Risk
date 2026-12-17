@@ -1,5 +1,7 @@
 # Welcome to my Credit Risk analysis Project
 
+**Credit:** adapted from [Predicting Credit Risk - Model Pipeline](https://www.kaggle.com/code/kabure/predicting-credit-risk-model-pipeline) by Leonardo Ferreira (Apache 2.0 license). I updated the code for current versions of Plotly, seaborn, and scikit-learn and re-ran the models.
+
 I will be doing some explorations through the German Credit Risk dataset to understand their distributions and patterns. I will use this readme file to document all my steps and thinking processes used in my analysis.
 
 # Introduction 
@@ -8,7 +10,7 @@ I will be doing some explorations through the German Credit Risk dataset to unde
 The original dataset contains 1000 entries with 20 categorial/symbolic attributes. In this dataset, each entry represents a person who takes credit by a bank. Each person is classified as good or bad credit risks according to the set of attributes.
 
 ### Content
-It is almost impossible to understand the original dataset due to its complicated system of categories and symbols. Thus, I wrote a small Python script to convert it into a readable CSV file. Several columns are simply ignored, because in my opinion either they are not important or their descriptions are obscure. The selected attributes are:
+I used the simplified CSV version shared on Kaggle as [German Credit Risk](https://www.kaggle.com/datasets/uciml/german-credit), with the good or bad risk column added. Its attributes are:
 
 - Age (numeric)
 - Sex (text: male, female)
